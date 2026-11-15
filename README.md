@@ -130,3 +130,13 @@ GET /api/posts/{id}
 
 DELETE /api/posts/{id}
 
+## ROADMAP
+
+- Cypress tests
+- Integration tests
+- Analytics
+- Alerts for errors
+- Github login
+- Moderate posts
+- Comments to posts
+- Email notifications to posts
